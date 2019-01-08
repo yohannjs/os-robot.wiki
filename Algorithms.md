@@ -1,0 +1,1 @@
+used for the two most important points: strategy to drop or throw balls, to find and pick up balls, competition with other robots, etc. Don't provide source code here, just try to describe the algorithms using a pseudo C language. Also, do comment those algorithms, and explain why you think they are efficient.
