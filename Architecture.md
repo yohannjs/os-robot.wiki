@@ -6,7 +6,7 @@ The core of the robot is the EV3 Intelligent Brick, built with an architecture c
 
 # Movement
 The function of the movement system is to move the robot to the desired positions around the arena.
-![](https://user-images.githubusercontent.com/45459897/51189884-4d979a00-18e1-11e9-9abe-46598f90304a.jpg)
+![Movement](https://user-images.githubusercontent.com/45459897/51189884-4d979a00-18e1-11e9-9abe-46598f90304a.jpg).
 The system consists of the following sensors and actuators:
 * Two EV3 Large Servo Motors connected to the wheels to drive and turn.
 * One EV3 Gyro Sensor thats keeps track of the heading while turning for correction and adjustments.
@@ -14,7 +14,7 @@ The system consists of the following sensors and actuators:
 
 # Claw
 The function of the claw system is to grab, hold, throw and drop balls. 
-![](https://user-images.githubusercontent.com/45459897/51190001-89cafa80-18e1-11e9-97b1-882d7dd54d29.jpg)
+![Claw](https://user-images.githubusercontent.com/45459897/51190001-89cafa80-18e1-11e9-97b1-882d7dd54d29.jpg)
 The claw consists of the following actuators:
 * One EV3 Large Servo Motor to raise and lower the arm of the claw 
 * One EV3 Medium Servo Motor to grab and throw balls.
@@ -22,7 +22,7 @@ The claw also include a guard to prevent balls from rolling away after the arm i
 
 # Scan 
 The scan system is used to detect balls placed at random locations around the arena. 
-![](https://user-images.githubusercontent.com/45459897/51190423-78ceb900-18e2-11e9-97bc-6d3b06ab8f7b.jpg)
+![Scan](https://user-images.githubusercontent.com/45459897/51190423-78ceb900-18e2-11e9-97bc-6d3b06ab8f7b.jpg)
 The scan system consists only of one sensor:
 * One EV3 Ultrasonic Sensor to detect distance to nearby object.
 
