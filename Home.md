@@ -5,4 +5,23 @@ The task was to build and program a robot using the LEGO Mindstorm EV3 capable o
 
 # Game description
 
-The basketball match takes place in a stadium with two opposing robots having 4 minutes at most to scoring the most points. Points are won by sending a ball in the basket from either the front area or far area. 
+The "basketball" match takes place in a stadium where two opposing robots try to score the most points in four minutes. Points are won by sending a ball in the basket from either the front area or far area.
+
+There is a game server and each competing robot has to connect to this. This server sends out a message when the game starts and when it is over. The robot also has to send a message to this server when it scores. 
+
+The stadium is 2mx1m20. Each robot has its own 1mx1m20 half in which it is generally supposed to stay. Crossing the field into the other robots half results in a penalty of -1 point. If a robot scores from the far-area which is 40 cm or more from the side of the field containing the goal, 3 points is rewarded. If scores closer to the goal-side than this 1 point is rewarded. 
+
+Four balls are randomly placed in each half of the field. In addition to this the robot can contain up to two balls when the game starts. If the robot cannot contain these balls its team can place them wherever they want on the stadium.
+
+# Robot specifications
+
+* There is to be no communication to the robot during the competition except for that of the game server.
+
+* The robot can be maximum 35x35cm big. 
+
+* The robot must contain a flag with group number clearly visible from at least two sides. 
+
+* The robot can have up to four sensors and four engines.
+
+* The robot can contain and release obstacles but destructive weapons are not allowed.
+
