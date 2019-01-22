@@ -1,4 +1,4 @@
-# Kob-E
+# KOB-E
 
 This project was carried out in connection with the subject Operating Systems in Eurecom Fall of 2018.
 The task was to build and program a robot in C using the LEGO Mindstorm EV3 capable of playing a "basketball" match. A formal description of the basketball game is given below. 
